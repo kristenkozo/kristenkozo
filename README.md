@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,25:1a0033,50:4b0082,75:6366F1,100:c71585&height=230&section=header&text=kristenkozo&fontSize=72&fontColor=ffffff&fontAlignY=35&desc=enterprise%20data%20intelligence%20%E2%80%A2%20full-stack%20engineer%20%E2%80%A2%20digital%20designer&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0B,25:1a0033,50:4b0082,75:6366F1,100:c71585&height=230&section=header&text=kristenkozo&fontSize=72&fontColor=ffffff&fontAlignY=35&desc=we%20all%20have%20limitless%20potential%20%E2%9C%A8&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/kristenkozo">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=C71585&center=true&vCenter=true&width=750&lines=python+%C2%B7+typescript+%C2%B7+html%2Fcss+%C2%B7+latex;building+data+platforms+that+actually+breathe;quantum+states+%E2%86%92+neural+spikes+%E2%86%92+emergent+thought;lakehouse+%E2%86%92+iceberg+%E2%86%92+trino+%E2%86%92+open+standards;designing+pixels+%C2%B7+debugging+reality;%E2%9C%A6+there+are+things+in+the+data+%E2%9C%A6" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=800&color=C71585&center=true&vCenter=true&width=750&lines=data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;python+%C2%B7+typescript+%C2%B7+html%2Fcss+%C2%B7+latex;building+things+that+make+you+go+%22oh+that%27s+nice%22;sims+houses+%3E+real+houses+%28honestly%29;quantum+curious+%C2%B7+neuroscience+nerd;%E2%9C%A8+limitless+potential+starts+here+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![Location](https://img.shields.io/badge/based_in-new_york_city-0a0a0a?style=for-the-badge&labelColor=1a0033&color=c71585)]()
-[![Focus](https://img.shields.io/badge/focus-enterprise_data_intelligence-0a0a0a?style=for-the-badge&labelColor=1a0033&color=9400d3)]()
-[![HBDI](https://img.shields.io/badge/HBDI-visionary_analyst_(A%2FD)-0a0a0a?style=for-the-badge&labelColor=1a0033&color=6366F1)]()
-[![DXData](https://img.shields.io/badge/dxdata.dev-live-0a0a0a?style=for-the-badge&labelColor=1a0033&color=22D3EE)](https://dxdata.dev)
+[![NYC](https://img.shields.io/badge/%F0%9F%8C%86-new_york_city-0a0a0a?style=for-the-badge&labelColor=1a0033&color=c71585)]()
+[![Nevollo](https://img.shields.io/badge/%E2%9C%A8-nevollo_brands-0a0a0a?style=for-the-badge&labelColor=1a0033&color=9400d3)]()
+[![DXData](https://img.shields.io/badge/%F0%9F%94%AE-dxdata.dev-0a0a0a?style=for-the-badge&labelColor=1a0033&color=22D3EE)](https://dxdata.dev)
 
 </div>
 
@@ -19,51 +18,49 @@
 
 <div align="center">
 
-### `~ $ whoami --verbose`
+### `~ $ whoami`
 
 </div>
 
-```yaml
-identity      : Kristen  ·  kristenkozo
-focus         : enterprise data intelligence & engineering
-business      : Nevollo Brands
-headspace     : strategic  ·  analytical  ·  deep-focus
-thrives_in    : ambiguity, whitespace, first drafts
-allergic_to   : rigid process, shallow work, meetings-as-theater
-
-cognitive:
-  hbdi_profile : A/D  (Visionary Analyst)
-  mode         : pattern recognition  ·  systems thinking
-  fuel         : silence, dark terminals, the right query at 2am
-
-languages:
-  daily_drivers : Python  ·  TypeScript  ·  JavaScript
-  markup        : HTML  ·  CSS  ·  LaTeX
-  query         : SQL  ·  DAX  ·  Spark SQL
-  low_code      : Power Automate  ·  Power Apps  ·  Power BI
-
-currently_fascinated_by:
-  - quantum computing & quantum information theory
-  - neuromorphic chip architectures
-  - brain-computer interfaces & neurotech
-  - the line where AI stops imitating neurons and starts being one
+```
+ hey, i'm kristen!                                          nyc-based
+ ---------------------------------------------------------------
+ by day    : enterprise data intelligence & engineering leader
+ by night  : building apps, designing brands, reading quantum
+             physics papers, and telling myself "one more game"
+ 
+ business  : nevollo brands  -  where engineering meets aesthetics
+ vibe      : if it's not beautiful AND functional, it's not done
+ believes  : we all have limitless potential  (yes, even at 2am)
+ 
+ brain type: analytical + visionary  (A/D whole-brain thinker)
+             i see patterns before i see problems, and i think
+             in systems. equal parts spreadsheet and daydream.
+             the kind of person who debugs code and wonders
+             about the nature of consciousness in the same hour.
+ 
+ languages : python  ·  typescript  ·  javascript
+             html/css  ·  latex  ·  sql
+ 
+ low-code  : power automate  ·  power apps  ·  power bi
+ 
+ fun fact  : i once spent 6 hours on a sims kitchen island
+             and mass effect: "just one more quest" is a lie.
 ```
 
 ---
 
 <div align="center">
 
-### `// the_stack`
+### `// the_toolkit`
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,latex,nextjs,react,tailwind,azure&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,latex,react,nextjs,tailwind,azure&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=kubernetes,docker,github,vscode,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,electron,github,vscode&theme=dark" />
 
 <br/><br/>
-
-**languages & frameworks**
 
 ![Python](https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -72,29 +69,21 @@ currently_fascinated_by:
 ![CSS3](https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/latex-008080?style=flat-square&logo=latex&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/react-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/tailwind_css-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**data & analytics**
-
+![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Electron](https://img.shields.io/badge/electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![Databricks](https://img.shields.io/badge/databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Apache Iceberg](https://img.shields.io/badge/iceberg-2F82FF?style=flat-square&logo=apache&logoColor=white)
 ![Trino](https://img.shields.io/badge/trino-DD00A1?style=flat-square&logo=trino&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/delta_lake-00ADD4?style=flat-square&logo=delta&logoColor=white)
-![Salesforce](https://img.shields.io/badge/salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-
-**power platform**
-
+![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Flux](https://img.shields.io/badge/flux_gitops-5468FF?style=flat-square&logo=flux&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/power_automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
 ![Power Apps](https://img.shields.io/badge/power_apps-742774?style=flat-square&logo=powerapps&logoColor=white)
 ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-**infra**
-
-![Kubernetes](https://img.shields.io/badge/kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 
 </div>
 
@@ -102,34 +91,48 @@ currently_fascinated_by:
 
 <div align="center">
 
-### `// nevollo_brands`
+### `// the_nevollo_ecosystem`
+
+*everything I build lives under [Nevollo Brands](https://github.com/kristenkozo) — where engineering meets aesthetics.*
 
 </div>
-
-> Building products that combine enterprise-grade engineering with brands that actually breathe.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [`dxdata`](https://github.com/kristenkozo/dxdata) &nbsp; [![Live](https://img.shields.io/badge/-dxdata.dev-22D3EE?style=flat-square)](https://dxdata.dev)
+#### DXData &nbsp; [![Live](https://img.shields.io/badge/-dxdata.dev-22D3EE?style=flat-square)](https://dxdata.dev)
+The flagship lakehouse platform. SQL analytics, data governance, pipeline orchestration — all in one place. Built on Apache Iceberg + Trino with a Next.js frontend that has its own design system (indigo + cyan on near-black, we call it "Technical Sublime"). Features a visual query builder, drag-and-drop dashboards, git-like data branching, and NL2SQL powered by AI.
 
-The flagship. An open data lakehouse platform built on **Apache Iceberg** and **Trino** — designed for SQL analytics, data governance, and pipeline orchestration. Features a "Technical Sublime" design system with an indigo + cyan palette, interactive product sections, and a comparison table that speaks for itself.
+`Next.js` `TypeScript` `Trino` `Iceberg` `Tailwind`
 
-Built with `Next.js` `TypeScript` `Tailwind` `Kubernetes`
+#### NeuRave
+Scientific computing meets creative exploration. Python-based research environment for neural signal processing, computational neuroscience experiments, and bridging the gap between data engineering and brain science.
+
+`Python` `Scientific Computing` `Neural Data`
+
+#### nxConstruct
+A polished desktop app for multi-agent AI orchestration. Think mission control for AI workflows — Electron + React GUI with a 20-agent mesh dashboard, multi-model composer (Claude, Gemini, OpenAI), context grounding pipeline, and live session management. Basically, the cockpit for everything else I build.
+
+`Electron` `React` `TypeScript` `Vite`
 
 </td>
 <td width="50%" valign="top">
 
-#### [`nxmail`](https://github.com/kristenkozo/nxmail) &nbsp; [![Live](https://img.shields.io/badge/-nx--mail.com-22D3EE?style=flat-square)](https://nx-mail.com)
+#### nxMail &nbsp; [![Live](https://img.shields.io/badge/-nx--mail.com-22D3EE?style=flat-square)](https://nx-mail.com)
+Privacy-first email from scratch. Gmail-style inbox with threading, rich compose, scheduled send, campaign analytics, and post-quantum cryptography (yes, really — ML-DSA-65 + ML-KEM-768). Currently on a 10-phase rebuild because v1 wasn't beautiful enough.
 
-Privacy-first email infrastructure. Custom domains, containerized deployment, currently mid-overhaul — 10-phase rebuild from the ground up.
+`Fastify` `TypeScript` `SQLite` `Post-Quantum Crypto`
 
-#### [`nxtransit`](https://github.com/kristenkozo/nxtransit) &nbsp; [![Live](https://img.shields.io/badge/-nxtransit.us-22D3EE?style=flat-square)](https://nxtransit.us)
+#### nxTransit &nbsp; [![Live](https://img.shields.io/badge/-nxtransit.us-22D3EE?style=flat-square)](https://nxtransit.us)
+Multimodal transit intelligence for NJ/NYC. Real-time departures, trip planning, disruption alerts — across NJ Transit, MTA, PATH, Citi Bike, and NYC Ferry. Web, mobile, and watch clients. Because commuting should at least have good UX.
 
-Transit intelligence platform. Real-time data, clean API design, monorepo architecture.
+`NestJS` `Turborepo` `React Native` `PostGIS`
 
-Built with `NestJS` `Fastify` `pnpm` `Turborepo`
+#### Undercloud (GitOps)
+The Kubernetes infrastructure that runs everything. Flux v2 GitOps managing the full production stack — from databases to observability to service mesh. Infrastructure-as-code, because clicking buttons in a dashboard is not engineering.
+
+`Kubernetes` `Flux` `Helm` `Kustomize`
 
 </td>
 </tr>
@@ -139,7 +142,9 @@ Built with `NestJS` `Fastify` `pnpm` `Turborepo`
 
 <div align="center">
 
-### `// the_rabbit_holes`
+### `// the_curiosities`
+
+*the stuff that keeps my brain buzzing at 2am*
 
 </div>
 
@@ -149,21 +154,21 @@ Built with `NestJS` `Fastify` `pnpm` `Turborepo`
 
 **quantum computing**
 
-The part of physics where observation changes the answer. I follow developments in quantum error correction, topological qubits, and the race to fault-tolerant systems. Mostly because a computer that runs on probability feels honest about the state of production data.
+Computers that run on probability? Honestly, that tracks with how production data behaves anyway. I follow the race toward fault-tolerant quantum systems — error correction, topological qubits, the whole beautiful mess. It's physics, math, and engineering having a three-way conversation, and I'm here for it.
 
 </td>
 <td width="33%" valign="top" align="center">
 
 **neurotech & BCIs**
 
-The brain is the original distributed system. I'm drawn to non-invasive BCIs, neural signal decoding, and the idea that thought could become a first-class input method. That keeps me up at night — happily.
+The brain is the original distributed system, and we're just now learning its API. I'm fascinated by non-invasive brain-computer interfaces and the idea that thought could become a first-class input method. NeuRave exists because I wanted to stop just reading about neural data and start playing with it.
 
 </td>
 <td width="33%" valign="top" align="center">
 
 **neuromorphic computing**
 
-Chips that spike instead of clock. Architectures that process information the way biological neurons do — event-driven, massively parallel, absurdly power-efficient. If classical computing is a spreadsheet, neuromorphic computing is intuition in silicon.
+Chips that spike instead of clock. Architectures that process information the way neurons actually do — event-driven, massively parallel, wildly power-efficient. If classical computing is a spreadsheet, neuromorphic computing is intuition in silicon. And that's just *cool*.
 
 </td>
 </tr>
@@ -205,19 +210,24 @@ Chips that spike instead of clock. Architectures that process information the wa
 
 <div align="center">
 
-### `// after_hours`
+### `// after hours`
 
 </div>
 
-> *"every good data model is just a cosmology with better naming conventions."*
+When the terminals close (they never really close), you'll find me:
 
-I'm someone who genuinely believes that design is thinking made visible. When I'm not engineering data systems, I'm designing — interfaces, brands, visual identities, layouts that feel right before you even understand why. I love the craft of pushing pixels until they click, the same way I love tuning a query until the execution plan is clean.
+- Building elaborate **Sims** houses with kitchens that took longer to design than some of my actual apps
+- Exploring **Minecraft** worlds with questionable redstone engineering and zero survival skills
+- Deep in whatever RPG just whispered "one more quest" — Mass Effect, Baldur's Gate, you name it
+- Doing meditation and breathwork (because the brain needs a reboot sometimes)
+- Walking through NYC and accidentally critiquing every storefront's typography
+- Sketching digital art, designing brand identities, and pushing pixels for fun
+- Reading papers on quantum decoherence and spiking neural networks like they're novels
 
-For fun, I'm a gamer at heart. You'll find me deep in **The Sims** building elaborate houses I'd never actually live in, exploring **Minecraft** worlds with way too many redstone contraptions, or locked into whatever RPG has me saying "just one more quest" at 1am. I also unwind through meditation and breathwork, take long walks through NYC that always turn into architecture reviews, and sketch digital art when the mood strikes.
+I genuinely believe design is thinking made visible. Whether it's a data platform, a transit app, or a GitHub profile — if it's not beautiful AND functional, it's not done yet.
 
-And yes, I read papers on spiking neural networks and quantum decoherence for fun.
-
-The through-line is always the same: **find the pattern, make it beautiful, ship it.**
+> *the through-line is always the same:*
+> ***find the pattern. make it beautiful. ship it.***
 
 ---
 
@@ -226,7 +236,7 @@ The through-line is always the same: **find the pattern, make it beautiful, ship
 <br/>
 
 <sub>
-the attention to detail here is the same as in production. &nbsp; that's the whole point.
+we all have limitless potential. &nbsp; yes, even at 2am. &nbsp; especially at 2am.
 </sub>
 
 <br/><br/>
