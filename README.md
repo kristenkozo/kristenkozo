@@ -20,15 +20,36 @@ Enterprise data intelligence lead by day, app builder and brand designer by nigh
 
 ### ✿ &nbsp; currently
 
-| ୨୧ &nbsp;building | ୨୧ &nbsp;learning | ୨୧ &nbsp;reading |
-| :---: | :---: | :---: |
-| <sub>dxdata v2 · nxMail ph.10</sub> | <sub>post-quantum · neuromorphic</sub> | <sub>quantum decoherence papers</sub> |
+<div align="center">
+<table>
+<tr>
+<th>୨୧ &nbsp;building</th>
+<th>୨୧ &nbsp;learning</th>
+<th>୨୧ &nbsp;reading</th>
+</tr>
+<tr>
+<td align="center"><sub>dxdata v2 · nxMail ph.10</sub></td>
+<td align="center"><sub>post-quantum · neuromorphic</sub></td>
+<td align="center"><sub>quantum decoherence papers</sub></td>
+</tr>
+</table>
+</div>
 
 ### ✿ &nbsp; the stack
 
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,react,nextjs,tailwindcss,nestjs,electron,postgres,docker,kubernetes,azure,githubactions,figma&perline=14&theme=dark" /><br/>
-<sub><code>python</code> · <code>typescript</code> · <code>sql</code> · <code>latex</code> · <code>databricks</code> · <code>trino</code> · <code>iceberg</code> · <code>flux gitops</code> · <code>power platform</code></sub>
+<p>
+<img src="https://img.shields.io/badge/python-0a0a0b?style=flat&logo=python&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/typescript-0a0a0b?style=flat&logo=typescript&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/sql-0a0a0b?style=flat&logo=postgresql&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/latex-0a0a0b?style=flat&logo=latex&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/databricks-0a0a0b?style=flat&logo=databricks&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/trino-0a0a0b?style=flat&logo=trino&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/iceberg-0a0a0b?style=flat&logo=apacheiceberg&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/flux-0a0a0b?style=flat&logo=flux&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/power%20platform-0a0a0b?style=flat&logo=powerbi&logoColor=f472b6&labelColor=0a0a0b" />
+</p>
 </div>
 
 ### ✿ &nbsp; the nevollo ecosystem
