@@ -28,7 +28,7 @@ Enterprise data intelligence lead by day, app builder and brand designer by nigh
 
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,react,nextjs,tailwindcss,nestjs,electron,postgres,docker,kubernetes,azure,githubactions,figma&perline=14&theme=dark" /><br/>
-<sub>`python` · `typescript` · `sql` · `latex` · `databricks` · `trino` · `iceberg` · `flux gitops` · `power platform`</sub>
+<sub><code>python</code> · <code>typescript</code> · <code>sql</code> · <code>latex</code> · <code>databricks</code> · <code>trino</code> · <code>iceberg</code> · <code>flux gitops</code> · <code>power platform</code></sub>
 </div>
 
 ### ✿ &nbsp; the nevollo ecosystem
