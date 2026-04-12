@@ -1,8 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,40:2d0a1f,75:9d174d,100:f472b6&height=160&section=header&text=kristen&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=data%20%C2%B7%20design%20%C2%B7%20systems%20that%20feel%20inevitable&descSize=13&descAlignY=68&animation=fadeIn" width="100%"/>
+<br/>
 
-<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=800&color=F472B6&center=true&vCenter=true&width=560&lines=enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
+# hi, I'm kristen ⋆˚✿˖°
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=F472B6&center=true&vCenter=true&width=620&lines=data+%C2%B7+design+%C2%B7+systems+that+feel+inevitable;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:f472b6,50:9d174d,100:0a0a0b&height=2&width=600" />
+
+<br/><br/>
 
 <p>
 <img src="https://img.shields.io/badge/new%20york%20city-0a0a0b?style=flat-square&labelColor=0a0a0b&color=ec4899" />
