@@ -11,10 +11,11 @@
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" /></a>
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
+</div>
 
 > `[DECRYPTING] dossier.enc... COMPLETE`
+<div align="center">
 
 <i>App builder and brand designer by night, engineer by day.<br>The kind of person who debugs a pipeline and wonders about the nature of consciousness in the same hour.<br>I think in systems and ship in pixels — equal parts spreadsheet and daydream.</i>
 
