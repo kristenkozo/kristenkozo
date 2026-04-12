@@ -1,7 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a1535,8:6b1d42,18:7a2048,28:9d3060,40:c36692,52:e76571,64:ec4899,76:f1919a,88:f9a8d4,100:fcd5ce&height=280&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B%F0%9F%8F%BB&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=building%20things%20that%20make%20you%20go%20%22oh%20that%27s%20nice%22&descSize=14&descAlignY=56&descColor=fcd5ce&animation=fadeIn" width="100%"/>
-<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=c36692&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%A8;data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a1535,8:6b1d42,18:7a2048,28:9d3060,40:c36692,52:e76571,64:ec4899,76:f1919a,88:f9a8d4,100:fcd5ce&height=280&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B%F0%9F%8F%BB&fontSize=50&fontColor=ffffff&fontAlignY=45&animation=fadeIn" width="100%"/>
+<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=Raleway&weight=400&size=15&duration=3500&pause=800&color=c36692&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%A8;data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
 <p>
 <img src="https://img.shields.io/badge/new%20york%20city-0a0a0b?style=flat-square&labelColor=0a0a0b&color=e76571" />
