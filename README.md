@@ -1,12 +1,8 @@
-```
-> DECRYPTING identity.dat... COMPLETE
-```
+> `[DECRYPTING] identity.dat... COMPLETE`
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0e25,12:7a1830,28:a82550,45:d1404a,62:e93363,80:f53a6c,100:ff5466&height=180&section=header&text=Hi,%20I'm%20Kristen%20%F0%9F%91%8B%F0%9F%8F%BB&fontSize=42&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
 
-```
-> ACCESS GRANTED  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS
-```
+> `[ACCESS GRANTED]  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS`
 
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" /></a>
 
@@ -156,9 +152,7 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 </div>
 
-```
-> CONNECTION SECURE  //  END TRANSMISSION
-```
+> `[CONNECTION SECURE]  //  END TRANSMISSION`
 
 <div align="center">
 
