@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,15:1a1040,30:4a1942,50:9d3060,70:e76571,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,12:1a1040,28:4a1942,45:9d3060,62:e76571,78:ec4899,100:f9a8d4&height=280&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=data%20engineer%20%C2%B7%20app%20builder%20%C2%B7%20pixel%20perfectionist&descSize=14&descAlignY=56&descColor=f9a8d4&animation=twinkling" width="100%"/>
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=E76571&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%A8;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
 <p>
