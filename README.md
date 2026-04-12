@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,30:2d0a1f,60:9d174d,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%E2%9C%BF&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=fadeIn" width="100%"/>
-
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=F472B6&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%BF;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
 <p>
@@ -17,23 +16,6 @@
 Enterprise data intelligence lead by day, app builder and brand designer by night. I think in systems and ship in pixels — equal parts spreadsheet and daydream, the kind of person who debugs a pipeline and wonders about the nature of consciousness in the same hour. Everything I build lives under **Nevollo Brands**, where engineering meets aesthetics.
 
 <sub>*find the pattern. &nbsp;make it beautiful. &nbsp;ship it.*</sub>
-
-### currently
-
-<div align="center">
-<table>
-<tr>
-<th>building</th>
-<th>learning</th>
-<th>reading</th>
-</tr>
-<tr>
-<td align="center"><sub>dxdata v2 · nxMail ph.10</sub></td>
-<td align="center"><sub>post-quantum · neuromorphic</sub></td>
-<td align="center"><sub>quantum decoherence papers</sub></td>
-</tr>
-</table>
-</div>
 
 ### the stack
 
@@ -126,10 +108,8 @@ Flux v2 GitOps running the full production stack. Infrastructure-as-code, end to
 ### the metrics
 
 <div align="center">
-<table border="0"><tr>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=ec4899&icon_color=f472b6&text_color=e5e5e5&bg_color=0a0a0b&ring_color=be185d&include_all_commits=true" /></td>
-<td align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=ec4899&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" /></td>
-</tr></table>
+
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=ec4899&icon_color=f472b6&text_color=e5e5e5&bg_color=0a0a0b&ring_color=be185d&include_all_commits=true" />&nbsp;&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=ec4899&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" />
 
 <img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=be185d&ring=ec4899&fire=f472b6&currStreakLabel=ec4899&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
 
