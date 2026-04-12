@@ -12,20 +12,20 @@
 
 </div>
 
-### ✿ &nbsp; about
+### about
 
 Enterprise data intelligence lead by day, app builder and brand designer by night. I think in systems and ship in pixels — equal parts spreadsheet and daydream, the kind of person who debugs a pipeline and wonders about the nature of consciousness in the same hour. Everything I build lives under **Nevollo Brands**, where engineering meets aesthetics.
 
-> *find the pattern. &nbsp;make it beautiful. &nbsp;ship it.*
+<sub>*find the pattern. &nbsp;make it beautiful. &nbsp;ship it.*</sub>
 
-### ✿ &nbsp; currently
+### currently
 
 <div align="center">
 <table>
 <tr>
-<th>୨୧ &nbsp;building</th>
-<th>୨୧ &nbsp;learning</th>
-<th>୨୧ &nbsp;reading</th>
+<th>building</th>
+<th>learning</th>
+<th>reading</th>
 </tr>
 <tr>
 <td align="center"><sub>dxdata v2 · nxMail ph.10</sub></td>
@@ -35,7 +35,7 @@ Enterprise data intelligence lead by day, app builder and brand designer by nigh
 </table>
 </div>
 
-### ✿ &nbsp; the stack
+### the stack
 
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,react,nextjs,tailwindcss,nestjs,electron,postgres,docker,kubernetes,azure,githubactions,figma&perline=14&theme=dark" /><br/>
@@ -52,13 +52,13 @@ Enterprise data intelligence lead by day, app builder and brand designer by nigh
 </p>
 </div>
 
-### ✿ &nbsp; the nevollo ecosystem
+### the nevollo ecosystem
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;DXData** — <sub>[`dxdata.dev`](https://dxdata.dev) · *the flagship*</sub>
+**DXData** — <sub>[`dxdata.dev`](https://dxdata.dev) · *the flagship*</sub>
 
 Lakehouse platform for SQL analytics, governance, and orchestration. Iceberg + Trino under a Next.js frontend with its own design system. Visual query builder, git-like data branching, NL2SQL.
 
@@ -67,7 +67,7 @@ Lakehouse platform for SQL analytics, governance, and orchestration. Iceberg + T
 </td>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;nxMail** — <sub>[`nx-mail.com`](https://nx-mail.com) · *privacy-first email*</sub>
+**nxMail** — <sub>[`nx-mail.com`](https://nx-mail.com) · *privacy-first email*</sub>
 
 Built from scratch. Threading, scheduled send, campaign analytics, and real post-quantum cryptography (ML-DSA-65 + ML-KEM-768).
 
@@ -78,7 +78,7 @@ Built from scratch. Threading, scheduled send, campaign analytics, and real post
 <tr>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;nxConstruct** — <sub>*mission control for AI*</sub>
+**nxConstruct** — <sub>*mission control for AI*</sub>
 
 Desktop cockpit for multi-agent orchestration. Electron + React, 20-agent mesh, multi-model composer across Claude, Gemini, and OpenAI.
 
@@ -87,7 +87,7 @@ Desktop cockpit for multi-agent orchestration. Electron + React, 20-agent mesh, 
 </td>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;nxTransit** — <sub>[`nxtransit.us`](https://nxtransit.us) · *NJ/NYC, unified*</sub>
+**nxTransit** — <sub>[`nxtransit.us`](https://nxtransit.us) · *NJ/NYC, unified*</sub>
 
 Real-time multimodal transit across NJ Transit, MTA, PATH, Citi Bike, and NYC Ferry. Web, mobile, and watch clients.
 
@@ -98,7 +98,7 @@ Real-time multimodal transit across NJ Transit, MTA, PATH, Citi Bike, and NYC Fe
 <tr>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;NeuRave** — <sub>*where code meets neurons*</sub>
+**NeuRave** — <sub>*where code meets neurons*</sub>
 
 Python research environment for neural signal processing. Computational neuroscience for people who also write SQL.
 
@@ -107,7 +107,7 @@ Python research environment for neural signal processing. Computational neurosci
 </td>
 <td width="50%" valign="top">
 
-**୨୧ &nbsp;Undercloud** — <sub>*the substrate*</sub>
+**Undercloud** — <sub>*the substrate*</sub>
 
 Flux v2 GitOps running the full production stack. Infrastructure-as-code, end to end.
 
@@ -117,14 +117,13 @@ Flux v2 GitOps running the full production stack. Infrastructure-as-code, end to
 </tr>
 </table>
 
-### ✿ &nbsp; curiosities
+### curiosities
 
 <div align="center">
-<sub><em>the stuff that keeps my brain buzzing at 2am</em></sub><br/><br/>
 <kbd>&nbsp;quantum computing&nbsp;</kbd> &nbsp; <kbd>&nbsp;neurotech &amp; BCIs&nbsp;</kbd> &nbsp; <kbd>&nbsp;neuromorphic chips&nbsp;</kbd> &nbsp; <kbd>&nbsp;AI research&nbsp;</kbd>
 </div>
 
-### ✿ &nbsp; the metrics
+### the metrics
 
 <div align="center">
 <table border="0"><tr>
@@ -137,13 +136,11 @@ Flux v2 GitOps running the full production stack. Infrastructure-as-code, end to
 <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ec4899&line=f472b6&point=ffffff&area=true&area_color=9d174d&hide_border=true&custom_title=contribution%20topology" />
 </div>
 
-### ✿ &nbsp; after hours
+### after hours
 
 When the terminals close *(they never really close)* — elaborate **Sims** kitchens that took longer than some of my actual apps, whatever RPG just whispered *"one more quest,"* walking NYC and silently critiquing every storefront's typography, and reading papers on quantum decoherence like they're novels.
 
 <div align="center">
-
-<sub>✦ &nbsp;we all have limitless potential &nbsp;—&nbsp; especially at 2am &nbsp;✦</sub>
 
 <a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=ec4899" /></a>
 <a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=be185d" /></a>
