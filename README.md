@@ -21,7 +21,7 @@ kristen@nevollo:~$ cat dossier.enc
   ROLE   :: app builder & brand designer (nights) / engineer (days)
   TRAIT  :: debugs pipelines while pondering the nature of consciousness
   STYLE  :: thinks in systems, ships in pixels
-  MIX    :: 50% spreadsheet · 50% daydream
+  MIX    :: 50% parquet file · 50% fever dream
 
 kristen@nevollo:~$ echo $MOTTO
   ↳ "find the pattern. make it beautiful. ship it."
