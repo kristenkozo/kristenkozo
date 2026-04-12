@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,30:2d0a1f,60:9d174d,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%E2%9C%BF&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=fadeIn" width="100%"/>
-<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=F472B6&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%BF;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,20:0f1b3d,45:1a1040,65:4a1942,85:c94a5a,100:e76571&height=200&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=fadeIn" width="100%"/>
+<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=E76571&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%A8;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
 <p>
-<img src="https://img.shields.io/badge/new%20york%20city-0a0a0b?style=flat-square&labelColor=0a0a0b&color=ec4899" />
+<img src="https://img.shields.io/badge/new%20york%20city-0a0a0b?style=flat-square&labelColor=0a0a0b&color=e76571" />
 <img src="https://img.shields.io/badge/nevollo%20brands-0a0a0b?style=flat-square&labelColor=0a0a0b&color=be185d" />
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=flat-square&labelColor=0a0a0b&color=f472b6" /></a>
+<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=flat-square&labelColor=0a0a0b&color=e76571" /></a>
 </p>
 
 </div>
@@ -22,15 +22,15 @@ Enterprise data intelligence lead by day, app builder and brand designer by nigh
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,react,nextjs,tailwindcss,nestjs,electron,postgres,docker,kubernetes,azure,githubactions,figma&perline=14&theme=dark" /><br/>
 <p>
-<img src="https://img.shields.io/badge/python-0a0a0b?style=flat&logo=python&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/typescript-0a0a0b?style=flat&logo=typescript&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/sql-0a0a0b?style=flat&logo=postgresql&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/latex-0a0a0b?style=flat&logo=latex&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/databricks-0a0a0b?style=flat&logo=databricks&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/trino-0a0a0b?style=flat&logo=trino&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/iceberg-0a0a0b?style=flat&logo=apacheiceberg&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/flux-0a0a0b?style=flat&logo=flux&logoColor=f472b6&labelColor=0a0a0b" />
-<img src="https://img.shields.io/badge/power%20platform-0a0a0b?style=flat&logo=powerbi&logoColor=f472b6&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/python-0a0a0b?style=flat&logo=python&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/typescript-0a0a0b?style=flat&logo=typescript&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/sql-0a0a0b?style=flat&logo=postgresql&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/latex-0a0a0b?style=flat&logo=latex&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/databricks-0a0a0b?style=flat&logo=databricks&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/trino-0a0a0b?style=flat&logo=trino&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/iceberg-0a0a0b?style=flat&logo=apacheiceberg&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/flux-0a0a0b?style=flat&logo=flux&logoColor=e76571&labelColor=0a0a0b" />
+<img src="https://img.shields.io/badge/power%20platform-0a0a0b?style=flat&logo=powerbi&logoColor=e76571&labelColor=0a0a0b" />
 </p>
 </div>
 
@@ -109,11 +109,11 @@ Flux v2 GitOps running the full production stack. Infrastructure-as-code, end to
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=ec4899&icon_color=f472b6&text_color=e5e5e5&bg_color=0a0a0b&ring_color=be185d&include_all_commits=true" />&nbsp;&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=ec4899&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" />
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=e76571&icon_color=e76571&text_color=e5e5e5&bg_color=0a0a0b&ring_color=c94a5a&include_all_commits=true" />&nbsp;&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=e76571&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" />
 
-<img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=be185d&ring=ec4899&fire=f472b6&currStreakLabel=ec4899&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
+<img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=be185d&ring=e76571&fire=e76571&currStreakLabel=e76571&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
 
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ec4899&line=f472b6&point=ffffff&area=true&area_color=9d174d&hide_border=true&custom_title=contribution%20topology" />
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=e76571&line=e76571&point=ffffff&area=true&area_color=4a1942&hide_border=true&custom_title=contribution%20topology" />
 </div>
 
 ### after hours
@@ -122,9 +122,9 @@ When the terminals close *(they never really close)* — elaborate **Sims** kitc
 
 <div align="center">
 
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=ec4899" /></a>
+<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=e76571" /></a>
 <a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=be185d" /></a>
-<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=f472b6" /></a>
+<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=e76571" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,40:9d174d,75:2d0a1f,100:0a0a0b&height=80&section=footer" width="100%"/>
 
