@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,30:2d0a1f,60:9d174d,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%E2%9C%BF&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=data%20%C2%B7%20design%20%C2%B7%20systems%20that%20feel%20inevitable&descSize=14&descAlignY=64&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0b,30:2d0a1f,60:9d174d,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%E2%9C%BF&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=F472B6&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%BF;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
