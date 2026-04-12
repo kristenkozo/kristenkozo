@@ -13,9 +13,23 @@
 > `[DECRYPTING] dossier.enc... COMPLETE`
 <div align="center">
 
-<i>App builder and brand designer by night, engineer by day.<br>The kind of person who debugs a pipeline and wonders about the nature of consciousness in the same hour.<br>I think in systems and ship in pixels — equal parts spreadsheet and daydream.</i>
+</div>
 
-<code>"find the pattern. make it beautiful. ship it."</code>
+```console
+kristen@nevollo:~$ cat dossier.enc
+
+  ROLE   :: app builder & brand designer (nights) / engineer (days)
+  TRAIT  :: debugs pipelines while pondering the nature of consciousness
+  STYLE  :: thinks in systems, ships in pixels
+  MIX    :: 50% spreadsheet · 50% daydream
+
+kristen@nevollo:~$ echo $MOTTO
+  ↳ "find the pattern. make it beautiful. ship it."
+
+kristen@nevollo:~$ _
+```
+
+<div align="center">
 
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="60%" />
 
