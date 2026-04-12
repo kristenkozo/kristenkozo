@@ -124,44 +124,30 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 > `[SCANNING] interests.log... 4 ACTIVE THREADS`
 
 <div align="center">
-
 <img src="https://img.shields.io/badge/quantum%20computing-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
 <img src="https://img.shields.io/badge/neurotech%20%26%20BCIs-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
 <img src="https://img.shields.io/badge/neuromorphic%20chips-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
 <img src="https://img.shields.io/badge/AI%20research-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
-
-<br><br>
-
+<br>
 <img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
-
 </div>
 
 > `[EXTRACTING] metrics.telemetry... SIGNAL STRONG`
-
 <div align="center">
-
 <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=ff4d8d&icon_color=ff8db8&text_color=e5e5e5&bg_color=0a0a0b&ring_color=ff4d8d&include_all_commits=true" />&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=ff4d8d&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" />
-
+<br>
 <img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=ff4d8d&ring=ff8db8&fire=ff4d8d&currStreakLabel=ff4d8d&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
-
+<br>
 <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ff8db8&line=ff4d8d&point=ff8db8&area=true&area_color=2d0818&hide_border=true&custom_title=contribution%20topology" />
-
 <img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
-
 </div>
 
 > `[INTERCEPTED TRANSMISSION]  //  SOURCE: off-grid  //  CLASSIFICATION: personal`
-
 <div align="center">
-
 <i>When the terminals close (they never really close) — elaborate Sims kitchens that took longer than some of my actual apps, whatever RPG just whispered "one more quest," walking NYC and silently critiquing every storefront's typography, and reading papers on quantum decoherence like they're novels.</i>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
-
 <br>
-
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
+<br>
 <a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
 <a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
 <a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
