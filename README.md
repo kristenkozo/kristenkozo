@@ -18,24 +18,16 @@
 
 <i>App builder and brand designer by night, engineer by day.<br>The kind of person who debugs a pipeline and wonders about the nature of consciousness in the same hour.<br>I think in systems and ship in pixels — equal parts spreadsheet and daydream.</i>
 
-<br>
-
 <code>"find the pattern. make it beautiful. ship it."</code>
-
-<br>
 
 <img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="60%" />
 
 </div>
 
 > `[LOADING] arsenal.sys... 14 MODULES DETECTED`
-
 <div align="center">
-
 <img src="https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,react,nextjs,tailwindcss,nestjs,electron,postgres,docker,kubernetes,azure,githubactions,figma&perline=14&theme=dark" alt="stack" />
-
-<br><br>
-
+<br>
 <img src="https://img.shields.io/badge/python-0a0a0b?style=flat&logo=python&logoColor=ff4d8d" />
 <img src="https://img.shields.io/badge/typescript-0a0a0b?style=flat&logo=typescript&logoColor=ff4d8d" />
 <img src="https://img.shields.io/badge/sql-0a0a0b?style=flat&logo=postgresql&logoColor=ff4d8d" />
@@ -45,14 +37,10 @@
 <img src="https://img.shields.io/badge/iceberg-0a0a0b?style=flat&logo=apacheiceberg&logoColor=ff4d8d" />
 <img src="https://img.shields.io/badge/flux-0a0a0b?style=flat&logo=flux&logoColor=ff4d8d" />
 <img src="https://img.shields.io/badge/power%20platform-0a0a0b?style=flat&logo=microsoftpowerbi&logoColor=ff4d8d" />
-
 </div>
 
 > `[DECRYPTING] projects.db... 6 ACTIVE OPERATIONS FOUND`
-
-<div align="center">
-<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
-</div>
+<div align="center"><img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" /></div>
 
 <table width="100%">
 <tr>
