@@ -4,9 +4,7 @@
 
 > `[ACCESS GRANTED]  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS`
 
-<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
-</div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
