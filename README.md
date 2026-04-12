@@ -189,11 +189,8 @@ kristen@nevollo:~$ whoami --honestly
 > `[CONNECTION SECURE]  //  END TRANSMISSION`
 
 <div align="center">
-<br>
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&logo=googlechrome&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
-<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&logo=maildotru&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
-<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&logo=googlemaps&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
-<br><br>
+<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>&nbsp;<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>&nbsp;<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5466,20:f53a6c,38:e93363,55:d1404a,72:a82550,88:7a1830,100:4a0e25&height=120&section=footer" width="100%" />
 
 </div>
