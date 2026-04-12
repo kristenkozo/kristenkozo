@@ -2,7 +2,7 @@
 > DECRYPTING identity.dat... COMPLETE
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a1f4d,18:b02560,38:d12d75,58:e6357f,78:f54088,100:ff4d8d&height=180&section=header&text=Hi,%20I'm%20Kristen%20%F0%9F%91%8B%F0%9F%8F%BB&fontSize=42&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a1235,12:8a1f4d,28:b02560,45:d12d75,62:e6357f,80:f54088,100:ff4d8d&height=180&section=header&text=Hi,%20I'm%20Kristen%20%F0%9F%91%8B%F0%9F%8F%BB&fontSize=42&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
 
 ```
 > ACCESS GRANTED  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS
@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 
 > `[DECRYPTING] dossier.enc... COMPLETE`
 
@@ -24,7 +24,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="60%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="60%" />
 
 </div>
 
@@ -51,7 +51,7 @@
 > `[DECRYPTING] projects.db... 6 ACTIVE OPERATIONS FOUND`
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 </div>
 
 <table width="100%">
@@ -77,7 +77,7 @@ Privacy-first email client. Threading, scheduled send, campaign analytics, and p
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -100,7 +100,7 @@ Real-time multimodal transit for NJ/NYC. Web, mobile, and watch clients deliveri
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -129,7 +129,7 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 > `> ALL OPERATIONS: NEVOLLO BRANDS / NEW YORK CITY`
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 
 </div>
 
@@ -137,14 +137,14 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/quantum%20computing-0a0a0b?style=flat-square&color=0a0a0b&labelColor=ff4d8d" />
-<img src="https://img.shields.io/badge/neurotech%20%26%20BCIs-0a0a0b?style=flat-square&color=0a0a0b&labelColor=ff4d8d" />
-<img src="https://img.shields.io/badge/neuromorphic%20chips-0a0a0b?style=flat-square&color=0a0a0b&labelColor=ff4d8d" />
-<img src="https://img.shields.io/badge/AI%20research-0a0a0b?style=flat-square&color=0a0a0b&labelColor=ff4d8d" />
+<img src="https://img.shields.io/badge/quantum%20computing-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
+<img src="https://img.shields.io/badge/neurotech%20%26%20BCIs-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
+<img src="https://img.shields.io/badge/neuromorphic%20chips-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
+<img src="https://img.shields.io/badge/AI%20research-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d12d75" />
 
 <br><br>
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 
 </div>
 
@@ -156,9 +156,9 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 <img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=ff4d8d&ring=ff8db8&fire=ff4d8d&currStreakLabel=ff4d8d&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
 
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ffffff&line=ff4d8d&point=ffffff&area=true&area_color=4a0e2e&hide_border=true&custom_title=contribution%20topology" />
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ff8db8&line=ff4d8d&point=ff8db8&area=true&area_color=2d0818&hide_border=true&custom_title=contribution%20topology" />
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 
 </div>
 
@@ -170,14 +170,14 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 <br><br>
 
-<img src="https://img.shields.io/badge/-ff4d8d?style=flat-square&color=ff4d8d" height="2" width="100%" />
+<img src="https://img.shields.io/badge/-d12d75?style=flat-square&color=d12d75" height="2" width="100%" />
 
 <br>
 
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-0a0a0b?style=for-the-badge&color=ff4d8d" /></a>
-<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-0a0a0b?style=for-the-badge&color=ff4d8d" /></a>
-<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-0a0a0b?style=for-the-badge&color=ff4d8d" /></a>
-<a href="https://github.com/kristenkozo"><img src="https://img.shields.io/badge/github-0a0a0b?style=for-the-badge&logo=github&logoColor=ff4d8d&color=ff4d8d" /></a>
+<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
+<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
+<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff4d8d?style=for-the-badge&color=ff4d8d&labelColor=8a1f4d" /></a>
+<a href="https://github.com/kristenkozo"><img src="https://img.shields.io/badge/github-ff4d8d?style=for-the-badge&logo=github&logoColor=ffffff&color=ff4d8d&labelColor=8a1f4d" /></a>
 
 </div>
 
@@ -187,6 +187,6 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,18:f54088,38:e6357f,58:d12d75,78:b02560,100:8a1f4d&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4d8d,20:f54088,38:e6357f,55:d12d75,72:b02560,88:8a1f4d,100:5a1235&height=120&section=footer" width="100%" />
 
 </div>
