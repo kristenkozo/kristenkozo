@@ -15,7 +15,11 @@
 
 </div>
 
-```console
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
+
+```yaml
 kristen@nevollo:~$ cat dossier.enc
 
   ROLE   :: app builder & brand designer (nights) / engineer (days)
@@ -28,6 +32,10 @@ kristen@nevollo:~$ echo $MOTTO
 
 kristen@nevollo:~$ _
 ```
+
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
 
 <div align="center">
 
@@ -134,7 +142,11 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 > `[SCANNING] interests.log... 4 ACTIVE THREADS`
 
-```console
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
+
+```yaml
 kristen@nevollo:~$ tail -f interests.log --follow-threads
 
   [tid:0x01]  quantum_computing      status: RUNNING   cpu: 87%   state: curious
@@ -145,6 +157,10 @@ kristen@nevollo:~$ tail -f interests.log --follow-threads
 kristen@nevollo:~$ ^C
   ↳ all threads still active · exiting watcher · processes remain attached
 ```
+
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
@@ -162,7 +178,11 @@ kristen@nevollo:~$ ^C
 
 > `[INTERCEPTED TRANSMISSION]  //  SOURCE: off-grid  //  CLASSIFICATION: personal`
 
-```console
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
+
+```yaml
 kristen@nevollo:~$ ps aux | grep -i "after_hours"
 
   USER      PID    CMD                           STATUS      RUNTIME
@@ -174,6 +194,10 @@ kristen@nevollo:~$ ps aux | grep -i "after_hours"
 kristen@nevollo:~$ whoami --honestly
   ↳ the terminals never really close
 ```
+
+<div align="center">
+<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+</div>
 
 <div align="center">
 
