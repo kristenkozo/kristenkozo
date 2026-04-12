@@ -4,16 +4,15 @@
 
 > `[ACCESS GRANTED]  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS`
 
+<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
+</div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 </div>
 
 > `[DECRYPTING] dossier.enc... COMPLETE`
-<div align="center">
-
-</div>
 
 <div align="center">
 <img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
@@ -35,12 +34,6 @@ kristen@nevollo:~$ _
 
 <div align="center">
 <img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="60%" />
-
 </div>
 
 > `[LOADING] arsenal.sys... 14 MODULES DETECTED`
@@ -134,7 +127,7 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 <div align="center">
 
-> `> ALL OPERATIONS: NEVOLLO BRANDS / NEW YORK CITY`
+> `[SUMMARY] ALL OPERATIONS :: NEVOLLO BRANDS / NEW YORK CITY`
 
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 
@@ -160,10 +153,6 @@ kristen@nevollo:~$ ^C
 
 <div align="center">
 <img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
-</div>
-
-<div align="center">
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 </div>
 
 > `[EXTRACTING] metrics.telemetry... SIGNAL STRONG`
@@ -199,20 +188,14 @@ kristen@nevollo:~$ whoami --honestly
 <img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
 </div>
 
-<div align="center">
+> `[CONNECTION SECURE]  //  END TRANSMISSION`
 
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
+<div align="center">
 <br>
 <a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&logo=googlechrome&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
 <a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&logo=maildotru&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
 <a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&logo=googlemaps&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
-
-</div>
-
-> `[CONNECTION SECURE]  //  END TRANSMISSION`
-
-<div align="center">
-
+<br><br>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5466,20:f53a6c,38:e93363,55:d1404a,72:a82550,88:7a1830,100:4a0e25&height=120&section=footer" width="100%" />
 
 </div>
