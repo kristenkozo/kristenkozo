@@ -161,9 +161,22 @@ kristen@nevollo:~$ ^C
 </div>
 
 > `[INTERCEPTED TRANSMISSION]  //  SOURCE: off-grid  //  CLASSIFICATION: personal`
+
+```console
+kristen@nevollo:~$ ps aux | grep -i "after_hours"
+
+  USER      PID    CMD                           STATUS      RUNTIME
+  kristen   1337   sims4 --build-mode=obsessive  RUNNING     12h 47m
+  kristen   4096   rpg_session --just_one_more   RUNNING     ∞
+  kristen   2048   nyc_walker --typography-crit  RUNNING     ongoing
+  kristen   8192   quantum_papers.pdf            READING     bedside
+
+kristen@nevollo:~$ whoami --honestly
+  ↳ the terminals never really close
+```
+
 <div align="center">
-<i>When the terminals close (they never really close) — elaborate Sims kitchens that took longer than some of my actual apps, whatever RPG just whispered "one more quest," walking NYC and silently critiquing every storefront's typography, and reading papers on quantum decoherence like they're novels.</i>
-<br>
+
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 <br>
 <a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&logo=googlechrome&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
