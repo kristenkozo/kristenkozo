@@ -4,7 +4,7 @@
 
 > `[ACCESS GRANTED]  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS`
 
-<a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=620&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+cat+stack.txt+--+python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
@@ -145,10 +145,9 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 <br>
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 <br>
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&color=ff5466&labelColor=7a2028" /></a>
-<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&color=ff5466&labelColor=7a2028" /></a>
-<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&color=ff5466&labelColor=7a2028" /></a>
-<a href="https://github.com/kristenkozo"><img src="https://img.shields.io/badge/github-ff5466?style=for-the-badge&logo=github&logoColor=ffffff&color=ff5466&labelColor=7a2028" /></a>
+<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&logo=googlechrome&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
+<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&logo=maildotru&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
+<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&logo=googlemaps&logoColor=ff5466&color=ff5466&labelColor=0a0a0b" /></a>
 
 </div>
 
