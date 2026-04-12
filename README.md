@@ -134,12 +134,19 @@ Flux v2 GitOps infrastructure. Full production stack with declarative cluster ma
 
 > `[SCANNING] interests.log... 4 ACTIVE THREADS`
 
+```console
+kristen@nevollo:~$ tail -f interests.log --follow-threads
+
+  [tid:0x01]  quantum_computing      status: RUNNING   cpu: 87%   state: curious
+  [tid:0x02]  neurotech_and_bcis     status: RUNNING   cpu: 92%   state: obsessed
+  [tid:0x03]  neuromorphic_chips     status: RUNNING   cpu: 76%   state: intrigued
+  [tid:0x04]  ai_research            status: RUNNING   cpu: ∞%    state: hyperfixated
+
+kristen@nevollo:~$ ^C
+  ↳ all threads still active · exiting watcher · processes remain attached
+```
+
 <div align="center">
-<img src="https://img.shields.io/badge/quantum%20computing-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d1404a" />
-<img src="https://img.shields.io/badge/neurotech%20%26%20BCIs-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d1404a" />
-<img src="https://img.shields.io/badge/neuromorphic%20chips-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d1404a" />
-<img src="https://img.shields.io/badge/AI%20research-0a0a0b?style=flat-square&color=0a0a0b&labelColor=d1404a" />
-<br>
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
 </div>
 
