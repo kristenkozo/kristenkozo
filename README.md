@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,20:0f1b3d,45:1a1040,65:4a1942,85:c94a5a,100:e76571&height=200&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,15:1a1040,30:4a1942,50:9d3060,70:e76571,85:ec4899,100:f9a8d4&height=200&section=header&text=hi,%20I'm%20kristen%20%F0%9F%91%8B&fontSize=52&fontColor=ffffff&fontAlignY=48&animation=twinkling" width="100%"/>
 <a href="https://github.com/kristenkozo"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=800&color=E76571&center=true&vCenter=true&width=620&lines=welcome+to+my+little+corner+of+the+internet+%E2%9C%A8;enterprise+data+intelligence+%C2%B7+app+builder+%C2%B7+designer;python+%C2%B7+typescript+%C2%B7+sql+%C2%B7+a+lot+of+coffee;if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." /></a>
 
 <p>
@@ -126,6 +126,6 @@ When the terminals close *(they never really close)* — elaborate **Sims** kitc
 <a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=be185d" /></a>
 <a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-0a0a0b?style=for-the-badge&labelColor=0a0a0b&color=e76571" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,40:9d174d,75:2d0a1f,100:0a0a0b&height=80&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f9a8d4,20:ec4899,40:e76571,60:9d3060,80:4a1942,100:0a0a1a&height=90&section=footer" width="100%"/>
 
 </div>
