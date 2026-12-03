@@ -185,16 +185,12 @@ def card(width: int, height: int, title: str, body: str, stamp: str) -> str:
 <style>
   text {{ font-family: {FONT}; fill: {TEXT}; }}
   .muted {{ fill: {MUTED}; }} .accent {{ fill: {ACCENT}; }} .accent2 {{ fill: {ACCENT2}; }}
-  .fade {{ opacity: 0; animation: fade .6s ease-out forwards; }}
-  .grow {{ transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.8,.2,1) forwards; }}
-  .rise {{ transform-box: fill-box; transform-origin: center bottom; transform: scaleY(0); animation: rise .8s cubic-bezier(.2,.8,.2,1) forwards; }}
+  /* no entrance animations: browsers pause animations in off-screen images,
+     which would leave a card stuck half-drawn. only the cursor blinks. */
   .blink {{ animation: blink 1.1s steps(1) infinite; }}
-  @keyframes fade {{ to {{ opacity: 1; }} }}
-  @keyframes grow {{ to {{ transform: scaleX(1); }} }}
-  @keyframes rise {{ to {{ transform: scaleY(1); }} }}
   @keyframes blink {{ 50% {{ opacity: 0; }} }}
   @media (prefers-reduced-motion: reduce) {{
-    .fade, .grow, .rise {{ animation: none; opacity: 1; transform: none; }} .blink {{ animation: none; }}
+    .blink {{ animation: none; }}
   }}
 </style>
 <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="10" fill="{BG}" stroke="{EDGE}"/>

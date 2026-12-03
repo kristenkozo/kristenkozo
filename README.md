@@ -7,13 +7,13 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=680&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+ls+~%2Fbuilds+--+22+repos+%C2%B7+2%2C800%2B+commits+%C2%B7+1+cluster+to+rule+them+all;%24+cat+stack.txt+--+typescript+%C2%B7+go+%C2%B7+python+%C2%B7+swift+%C2%B7+rust+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
 
 <div align="center">
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
+<img src="assets/ui/rule.svg" height="2" width="100%" alt="" />
 </div>
 
 > `[DECRYPTING] dossier.enc... COMPLETE`
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 ```yaml
@@ -34,10 +34,14 @@ kristen@nevollo:~$ _
 ```
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 > `[MAPPING] topology.map... 1 CLUSTER · 0 REGRETS`
+
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
 
 ```text
 kristen@nevollo:~$ nx topology --render
@@ -63,10 +67,15 @@ kristen@nevollo:~$ nx topology --render
 ```
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 > `[LOADING] arsenal.sys... 7 MODULE GROUPS DETECTED`
+
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
+
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,go,py,swift,rust,cpp,react,nextjs,tailwindcss,nestjs,nodejs,electron&perline=12&theme=dark" alt="languages and frameworks" />
 <br>
@@ -102,8 +111,15 @@ kristen@nevollo:~$ lsmod --grouped
   crypto    :: ml-kem-768 · ml-dsa-65 · passkeys · hardware-bound keys · audit chains
 ```
 
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
+
 > `[DECRYPTING] projects.db... 18 OPERATIONS ACROSS 5 SECTORS`
-<div align="center"><img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" /></div>
+
+<div align="center">
+<img src="assets/ui/rule.svg" height="2" width="100%" alt="" />
+</div>
 
 ### `> SECTOR 01 :: PRODUCTS`
 
@@ -150,7 +166,7 @@ Real-time departures, alerts, line status, maps and trip planning across NJ TRAN
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="assets/ui/rule.svg" height="2" width="100%" alt="" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -191,7 +207,7 @@ Body-aware personal stylist and closet. Enter your measurements and four photos,
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="assets/ui/rule.svg" height="2" width="100%" alt="" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -278,7 +294,7 @@ A living knowledge graph of your codebases and notes, answering AI-agent context
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="assets/ui/rule.svg" height="2" width="100%" alt="" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -409,7 +425,7 @@ The dbt + Dagster warehouse behind DXData: medallion-layered models on Trino + I
 
 </td>
 </tr>
-<tr><td colspan="2"><div align="center"><img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" /></div></td></tr>
+<tr><td colspan="2"><div align="center"><img src="assets/ui/rule.svg" height="2" width="100%" alt="" /></div></td></tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -465,11 +481,15 @@ A Discord music and server-management bot that streams high-definition audio.
 
 > `[SUMMARY] ALL OPERATIONS :: NEVOLLO BRANDS / NEW YORK CITY`
 
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
+<img src="assets/ui/rule.svg" height="2" width="100%" alt="" />
 
 </div>
 
 > `[REPLAYING] build.history... 12 MONTHS RECOVERED`
+
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
 
 ```yaml
 kristen@nevollo:~$ git log --graph --since="12 months ago" --format="%ad  %s"
@@ -486,23 +506,31 @@ kristen@nevollo:~$ git log --graph --since="12 months ago" --format="%ad  %s"
   * HEAD     ...always one more
 ```
 
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
+
 > `[EXTRACTING] metrics.telemetry... PRIVATE REPOS INCLUDED · SIGNAL STRONG`
+
+<div align="center">
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
+</div>
+
 <div align="center">
 <img src="assets/metrics/overview.svg" width="49%" alt="overview: total commits, repositories, streaks, pull requests" />&nbsp;<img src="assets/metrics/languages.svg" width="49%" alt="languages across all repositories" />
 <img src="assets/metrics/activity.svg" width="99%" alt="commit heatmap for the last year" />
 <img src="assets/metrics/rhythm.svg" width="49%" alt="commits by hour of day" />&nbsp;<img src="assets/metrics/repos.svg" width="49%" alt="commits per repository" />
-<br>
-<sub><code>self-hosted telemetry · drawn from every repo, private ones included · refreshed daily by a GitHub Action</code></sub>
 </div>
+<p align="center"><sub><code>self-hosted telemetry · drawn from every repo, private ones included · refreshed daily by a GitHub Action</code></sub></p>
 
 <div align="center">
-<img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
+<img src="assets/ui/rule.svg" height="2" width="100%" alt="" />
 </div>
 
 > `[SCANNING] interests.log... 6 ACTIVE THREADS`
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 ```yaml
@@ -520,13 +548,13 @@ kristen@nevollo:~$ ^C
 ```
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 > `[INTERCEPTED TRANSMISSION]  //  SOURCE: off-grid  //  CLASSIFICATION: personal`
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 ```yaml
@@ -545,12 +573,12 @@ kristen@nevollo:~$ whoami --honestly
 ```
 
 <div align="center">
-<img src="https://img.shields.io/badge/-ff5466?style=flat-square&color=ff5466" height="1" width="95%" />
+<img src="assets/ui/rail.svg" height="1" width="95%" alt="" />
 </div>
 
 > `[CONNECTION SECURE]  //  END TRANSMISSION`
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5466,20:f53a6c,38:e93363,55:d1404a,72:a82550,88:7a1830,100:4a0e25&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5466,20:f53a6c,38:e93363,55:d1404a,72:a82550,88:7a1830,100:4a0e25&height=90&section=footer" width="100%" />
 
 </div>
