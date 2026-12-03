@@ -1,0 +1,174 @@
+{
+  "fingerprint": "ec14b146042a7f7f5e9af2d0ce362c8cc9dd23cf6d7d608d87d38baabde0ce9b",
+  "updated": "2026-12-02",
+  "total_commits": 2816,
+  "repos": 22,
+  "private": 22,
+  "prs": 146,
+  "merged": 138,
+  "active_days": 124,
+  "current_streak": 0,
+  "longest_streak": 8,
+  "busiest_day": [
+    "2026-03-14",
+    150
+  ],
+  "first_commit": "2025-01-10",
+  "year_commits": 2813,
+  "languages": [
+    [
+      "TypeScript",
+      0.7793
+    ],
+    [
+      "Go",
+      0.0917
+    ],
+    [
+      "Python",
+      0.0451
+    ],
+    [
+      "Swift",
+      0.0212
+    ],
+    [
+      "CSS",
+      0.0162
+    ],
+    [
+      "PLpgSQL",
+      0.0115
+    ],
+    [
+      "other",
+      0.035
+    ]
+  ],
+  "language_count": 22,
+  "hours": [
+    305,
+    124,
+    70,
+    56,
+    52,
+    31,
+    73,
+    31,
+    45,
+    46,
+    43,
+    51,
+    118,
+    121,
+    83,
+    132,
+    158,
+    166,
+    197,
+    147,
+    129,
+    179,
+    232,
+    227
+  ],
+  "weekdays": [
+    228,
+    58,
+    21,
+    54,
+    438,
+    1123,
+    894
+  ],
+  "per_repo": [
+    [
+      "undercloud-gitops",
+      1061
+    ],
+    [
+      "dxdata",
+      669
+    ],
+    [
+      "nxmcp",
+      194
+    ],
+    [
+      "nxtransit",
+      146
+    ],
+    [
+      "securx-stargate",
+      139
+    ],
+    [
+      "securxid",
+      117
+    ],
+    [
+      "nxconstruct",
+      78
+    ],
+    [
+      "minecraft",
+      62
+    ],
+    [
+      "hosted-minecraft",
+      61
+    ],
+    [
+      "nxcloset",
+      56
+    ],
+    [
+      "nxmail",
+      54
+    ],
+    [
+      "nxcontext",
+      40
+    ],
+    [
+      "nxone",
+      38
+    ],
+    [
+      "neurave",
+      32
+    ],
+    [
+      "unovi-portal",
+      26
+    ],
+    [
+      "dbt",
+      23
+    ],
+    [
+      "voulix",
+      11
+    ],
+    [
+      "voice-agent",
+      4
+    ],
+    [
+      "Modchemy",
+      2
+    ],
+    [
+      "nxbeat",
+      1
+    ],
+    [
+      "gt-context",
+      1
+    ],
+    [
+      "Code",
+      1
+    ]
+  ]
+}

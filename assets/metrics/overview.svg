@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="~/telemetry :: overview">
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #e5e5e5; }
+  .muted { fill: #8c7b7f; } .accent { fill: #ff5466; } .accent2 { fill: #ff9b8e; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .grow { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.8,.2,1) forwards; }
+  .rise { transform-box: fill-box; transform-origin: center bottom; transform: scaleY(0); animation: rise .8s cubic-bezier(.2,.8,.2,1) forwards; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { to { transform: scaleX(1); } }
+  @keyframes rise { to { transform: scaleY(1); } }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .fade, .grow, .rise { animation: none; opacity: 1; transform: none; } .blink { animation: none; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="419" height="219" rx="10" fill="#0a0a0b" stroke="#2a1218"/>
+<circle cx="20" cy="20" r="4" fill="#7a1830"/><circle cx="33" cy="20" r="4" fill="#d1404a"/><circle cx="46" cy="20" r="4" fill="#ff5466"/>
+<text x="62" y="24" font-size="12" class="accent">~/telemetry :: overview</text>
+<text x="402" y="24" font-size="10" class="muted" text-anchor="end">updated 2026-12-02</text>
+<line x1="16" y1="36" x2="404" y2="36" stroke="#2a1218"/>
+
+<text x="24" y="84" font-size="40" font-weight="700" class="accent fade">2,816</text>
+<text x="26" y="104" font-size="11" class="muted fade" style="animation-delay:.1s">commits shipped since jan 2025 · 2,813 in the last year</text>
+<g class="fade" style="animation-delay:0.25s"><text x="24" y="128" font-size="10" class="muted">repositories</text><text x="24" y="143" font-size="13">22 · all private</text></g><g class="fade" style="animation-delay:0.32s"><text x="220" y="128" font-size="10" class="muted">active days</text><text x="220" y="143" font-size="13">124</text></g><g class="fade" style="animation-delay:0.39s"><text x="24" y="159" font-size="10" class="muted">current streak</text><text x="24" y="174" font-size="13">0 days</text></g><g class="fade" style="animation-delay:0.46s"><text x="220" y="159" font-size="10" class="muted">longest streak</text><text x="220" y="174" font-size="13">8 days</text></g><g class="fade" style="animation-delay:0.53s"><text x="24" y="190" font-size="10" class="muted">pull requests</text><text x="24" y="205" font-size="13">146 · 138 merged</text></g><g class="fade" style="animation-delay:0.60s"><text x="220" y="190" font-size="10" class="muted">busiest day</text><text x="220" y="205" font-size="13">150 · mar 14</text></g>
+</svg>

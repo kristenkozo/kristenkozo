@@ -1,0 +1,16 @@
+{
+  "user": "kristenkozo",
+  "timezone": "America/New_York",
+  "output_dir": "assets/metrics",
+  "exclude": [
+    "kristenkozo"
+  ],
+  "ignore_languages": [
+    "HTML"
+  ],
+  "exclude_authors": [
+    "dependabot[bot]",
+    "github-actions[bot]",
+    "renovate[bot]"
+  ]
+}

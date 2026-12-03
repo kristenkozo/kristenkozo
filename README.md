@@ -4,7 +4,7 @@
 
 > `[ACCESS GRANTED]  //  user: kristenkozo  //  loc: NEW YORK CITY  //  org: NEVOLLO BRANDS`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=680&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+ls+~%2Fbuilds+--+20+repos+%C2%B7+2%2C800%2B+commits+%C2%B7+1+cluster+to+rule+them+all;%24+cat+stack.txt+--+typescript+%C2%B7+go+%C2%B7+python+%C2%B7+swift+%C2%B7+rust+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=3500&pause=800&color=e5e5e5&vCenter=true&width=680&height=28&lines=%24+echo+%22welcome+to+my+little+corner+of+the+internet%22+%E2%9C%A8;%24+whoami+--+data+engineer+%C2%B7+app+builder+%C2%B7+pixel+perfectionist;%24+ls+~%2Fbuilds+--+22+repos+%C2%B7+2%2C800%2B+commits+%C2%B7+1+cluster+to+rule+them+all;%24+cat+stack.txt+--+typescript+%C2%B7+go+%C2%B7+python+%C2%B7+swift+%C2%B7+rust+%C2%B7+a+lot+of+coffee;%24+cat+motto.txt+--+if+it%27s+not+beautiful+AND+functional%2C+it%27s+not+done." alt="typing" />
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
@@ -485,35 +485,14 @@ kristen@nevollo:~$ git log --graph --since="12 months ago" --format="%ad  %s"
   * HEAD     ...always one more
 ```
 
-> `[EXTRACTING] metrics.telemetry... SIGNAL STRONG`
+> `[EXTRACTING] metrics.telemetry... PRIVATE REPOS INCLUDED · SIGNAL STRONG`
 <div align="center">
-<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kristenkozo&show_icons=true&count_private=true&hide_border=true&title_color=ff5466&icon_color=ff9b8e&text_color=e5e5e5&bg_color=0a0a0b&ring_color=ff5466&include_all_commits=true" />&nbsp;<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kristenkozo&layout=compact&hide_border=true&title_color=ff5466&text_color=e5e5e5&bg_color=0a0a0b&langs_count=6" />
+<img src="assets/metrics/overview.svg" width="49%" alt="overview: total commits, repositories, streaks, pull requests" />&nbsp;<img src="assets/metrics/languages.svg" width="49%" alt="languages across all repositories" />
+<img src="assets/metrics/activity.svg" width="99%" alt="commit heatmap for the last year" />
+<img src="assets/metrics/rhythm.svg" width="49%" alt="commits by hour of day" />&nbsp;<img src="assets/metrics/repos.svg" width="49%" alt="commits per repository" />
 <br>
-<img src="https://streak-stats.demolab.com?user=kristenkozo&hide_border=true&background=0a0a0b&stroke=ff5466&ring=ff9b8e&fire=ff5466&currStreakLabel=ff5466&sideLabels=e5e5e5&currStreakNum=ffffff&sideNums=ffffff&dates=666666" />
-<br>
-<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=kristenkozo&bg_color=0a0a0b&color=ff9b8e&line=ff5466&point=ff9b8e&area=true&area_color=3d0a14&hide_border=true&custom_title=contribution%20topology" />
+<sub><code>self-hosted telemetry · drawn from every repo, private ones included · refreshed daily by a GitHub Action</code></sub>
 </div>
-
-```yaml
-kristen@nevollo:~$ nx ledger --commits --snapshot=2026-12
-
-  undercloud-gitops  ██████████████████████████████  1,061
-  dxdata             ███████████████████░░░░░░░░░░░    669
-  nxmcp              █████░░░░░░░░░░░░░░░░░░░░░░░░░    194
-  nxtransit          ████░░░░░░░░░░░░░░░░░░░░░░░░░░    146
-  securx-stargate    ████░░░░░░░░░░░░░░░░░░░░░░░░░░    139
-  securxid           ███░░░░░░░░░░░░░░░░░░░░░░░░░░░    117
-  nxconstruct        ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░     78
-  minecraft          ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░     62
-  nxcloset           ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░     56
-  nxmail             ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░     54
-  ...10 more         ███████░░░░░░░░░░░░░░░░░░░░░░░    237
-                                                    ───────
-                                              total   2,813
-
-kristen@nevollo:~$ nx ledger --languages
-  typescript 77.0% · go 7.8% · python 3.4% · swift 2.1% · sql 1.1% · rust 1.0%
-```
 
 <div align="center">
 <img src="https://img.shields.io/badge/-d1404a?style=flat-square&color=d1404a" height="2" width="100%" />
