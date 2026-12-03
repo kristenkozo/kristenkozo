@@ -110,7 +110,7 @@ kristen@nevollo:~$ lsmod --grouped
 <tr>
 <td width="50%" valign="top">
 
-> `[LIVE]` **DXDATA** — <a href="https://dxdata.dev"><code>dxdata.dev</code></a><br/>
+> `[LIVE]` **DXDATA**<br/>
 > *the flagship*
 
 Enterprise lakehouse platform: query, govern and orchestrate your data from one interface. Built on Iceberg + Trino, with git-like data branching through Nessie and an AI layer that turns plain English into SQL.
@@ -131,7 +131,7 @@ Enterprise lakehouse platform: query, govern and orchestrate your data from one 
 </td>
 <td width="50%" valign="top">
 
-> `[LIVE]` **NXTRANSIT** — <a href="https://nxtransit.us"><code>nxtransit.us</code></a><br/>
+> `[LIVE]` **NXTRANSIT**<br/>
 > *NJ/NYC, unified*
 
 Real-time departures, alerts, line status, maps and trip planning across NJ TRANSIT, MTA, PATH, NYC Ferry and Citi Bike, all in one place.
@@ -153,7 +153,7 @@ Real-time departures, alerts, line status, maps and trip planning across NJ TRAN
 <tr>
 <td width="50%" valign="top">
 
-> `[LIVE]` **NXMAIL** — <a href="https://nx-mail.com"><code>nx-mail.com</code></a><br/>
+> `[LIVE]` **NXMAIL**<br/>
 > *privacy-first email*
 
 Self-hosted email platform: Gmail-grade webmail, a transactional sending API and a campaign suite, with post-quantum cryptography (ML-DSA-65 + ML-KEM-768) baked into auth.
@@ -550,8 +550,6 @@ kristen@nevollo:~$ whoami --honestly
 > `[CONNECTION SECURE]  //  END TRANSMISSION`
 
 <div align="center">
-<a href="https://dxdata.dev"><img src="https://img.shields.io/badge/dxdata.dev-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>&nbsp;<a href="https://nx-mail.com"><img src="https://img.shields.io/badge/nx--mail.com-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>&nbsp;<a href="https://nxtransit.us"><img src="https://img.shields.io/badge/nxtransit.us-ff5466?style=for-the-badge&labelColor=0a0a0b" /></a>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5466,20:f53a6c,38:e93363,55:d1404a,72:a82550,88:7a1830,100:4a0e25&height=120&section=footer" width="100%" />
 
 </div>
