@@ -70,7 +70,7 @@ kristen@nevollo:~$ nx topology --render
 <div align="center">
 <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,go,py,swift,rust,cpp,react,nextjs,tailwindcss,nestjs,nodejs,electron&perline=12&theme=dark" alt="languages and frameworks" />
 <br>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,redis,docker,kubernetes,grafana,prometheus,githubactions,azure,vite,figma&perline=12&theme=dark" alt="data and infrastructure" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgres,redis,sqlite,docker,kubernetes,grafana,prometheus,githubactions,azure,vite,figma&perline=12&theme=dark" alt="data and infrastructure" />
 <br>
 <img src="https://img.shields.io/badge/sql-0a0a0b?style=flat&logo=postgresql&logoColor=ff5466" />
 <img src="https://img.shields.io/badge/trino-0a0a0b?style=flat&logo=trino&logoColor=ff5466" />
