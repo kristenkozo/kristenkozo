@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="224" viewBox="0 0 420 224" role="img" aria-label="~/telemetry :: commit ledger">
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; fill: #e5e5e5; }
+  .muted { fill: #8c7b7f; } .accent { fill: #ff5466; } .accent2 { fill: #ff9b8e; }
+  /* no entrance animations: browsers pause animations in off-screen images,
+     which would leave a card stuck half-drawn. only the cursor blinks. */
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .blink { animation: none; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="419" height="223" rx="10" fill="#0a0a0b" stroke="#2a1218"/>
+<circle cx="20" cy="20" r="4" fill="#7a1830"/><circle cx="33" cy="20" r="4" fill="#d1404a"/><circle cx="46" cy="20" r="4" fill="#ff5466"/>
+<text x="62" y="24" font-size="12" class="accent">~/telemetry :: commit ledger</text>
+<text x="402" y="24" font-size="10" class="muted" text-anchor="end">updated 2026-12-02</text>
+<line x1="16" y1="36" x2="404" y2="36" stroke="#2a1218"/>
+<text x="24" y="65" font-size="11">undercloud-gitops</text><rect x="164" y="56" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.00s" x="164" y="56" width="184.0" height="10" rx="5" fill="#ff5466"/><text x="396" y="65" font-size="11" class="muted" text-anchor="end">1,061</text><text x="24" y="83" font-size="11">dxdata</text><rect x="164" y="74" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.06s" x="164" y="74" width="116.0" height="10" rx="5" fill="#d1404a"/><text x="396" y="83" font-size="11" class="muted" text-anchor="end">669</text><text x="24" y="101" font-size="11">nxmcp</text><rect x="164" y="92" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.12s" x="164" y="92" width="33.6" height="10" rx="5" fill="#d1404a"/><text x="396" y="101" font-size="11" class="muted" text-anchor="end">194</text><text x="24" y="119" font-size="11">nxtransit</text><rect x="164" y="110" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.18s" x="164" y="110" width="25.3" height="10" rx="5" fill="#d1404a"/><text x="396" y="119" font-size="11" class="muted" text-anchor="end">146</text><text x="24" y="137" font-size="11">securx-stargate</text><rect x="164" y="128" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.24s" x="164" y="128" width="24.1" height="10" rx="5" fill="#d1404a"/><text x="396" y="137" font-size="11" class="muted" text-anchor="end">139</text><text x="24" y="155" font-size="11">securxid</text><rect x="164" y="146" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.30s" x="164" y="146" width="20.3" height="10" rx="5" fill="#d1404a"/><text x="396" y="155" font-size="11" class="muted" text-anchor="end">117</text><text x="24" y="173" font-size="11">nxconstruct</text><rect x="164" y="164" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.36s" x="164" y="164" width="13.5" height="10" rx="5" fill="#d1404a"/><text x="396" y="173" font-size="11" class="muted" text-anchor="end">78</text><text x="24" y="191" font-size="11">minecraft</text><rect x="164" y="182" width="184" height="10" rx="5" fill="#161013"/><rect class="grow" style="animation-delay:0.42s" x="164" y="182" width="10.8" height="10" rx="5" fill="#d1404a"/><text x="396" y="191" font-size="11" class="muted" text-anchor="end">62</text>
+<text x="24" y="212" font-size="10" class="muted">+ 14 more repos · 350 commits</text>
+</svg>
